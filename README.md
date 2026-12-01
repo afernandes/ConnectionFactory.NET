@@ -38,7 +38,7 @@ implementar funções similares ao iBATIS DAO simplificando a camada de persist�
 
 ## Compilação e dependências
 
-Os projetos usam .NET Framework 4.8 e log4net 3.5.0. Essa versão do log4net
+Os projetos usam .NET Framework 4.8 e log4net 3.6.0. Essa versão do log4net
 inclui a correção da CVE-2026-40021, que podia causar perda de eventos de log XML.
 Aplicações consumidoras devem usar .NET Framework 4.8 e recompilar com a nova
 dependência; configurações e redirecionamentos de assembly do log4net 2.x devem
