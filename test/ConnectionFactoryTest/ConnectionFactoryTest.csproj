@@ -39,7 +39,7 @@
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="log4net">
-      <HintPath>..\..\src\packages\log4net.3.5.0\lib\net462\log4net.dll</HintPath>
+      <HintPath>..\..\src\packages\log4net.3.6.0\lib\net462\log4net.dll</HintPath>
       <Private>True</Private>
     </Reference>
     <Reference Include="System" />
